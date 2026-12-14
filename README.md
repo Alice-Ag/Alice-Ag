@@ -5,7 +5,7 @@
 <br>
 
 <div align="center">
-  <em>A little bit of everything. Never just one thing.</em>
+  <em>A little bit of everything.</em>
 </div>
 
 <br>
@@ -21,7 +21,7 @@ Somewhere between code, creativity, design and a hundred other interests. I like
 
 > Curious by nature. Observant by habit. Always experimenting.
 
-**✦ INTO:** Technology · Design · Photography · Storytelling · Ideas · Exploring new possibilities
+**✦ INTO:** Technology · Design · Content · Storytelling · Ideas · Exploring new possibilities
 
 <div align="center">
   **EXPLORE** interests &nbsp; → &nbsp; **CREATE** experiences &nbsp; → &nbsp; **BUILD** ideas
