@@ -1,130 +1,91 @@
-
 <div align="center">
-  <img src="assets/alice-banner.png" width="100%" alt="Alice.exe banner">
+  <img src="assets/hero.svg" width="100%" alt="ALICE.EXE — Code, create, explore, repeat" />
 </div>
 
----
+<br>
 
-<h2 align="left">01 / PROFILE ✦</h2>
+<div align="center">
+  <em>A little bit of everything. Never just one thing.</em>
+</div>
 
-### Alice Agarwal
+<br>
 
+<img src="assets/labels/01-profile.svg" width="100%" alt="01 / Profile" />
+
+### Alice Agarwal ✦
 **CSE @ JIIT Noida · Creative thinker · Developer**
 
-> I get excited about exploring new things, noticing little details and making ideas come alive.
->
-> Somewhere between code, creativity, design and a hundred other interests.
->
+I get excited about exploring new things, noticing little details and making ideas come alive.
+
+Somewhere between code, creativity, design and a hundred other interests. I like understanding how things work, asking questions, experimenting, and finding unexpected connections between ideas.
+
 > Curious by nature. Observant by habit. Always experimenting.
 
-**A little bit of everything. Never just one thing.**
-
-✦ **INTO:** Technology · Design · Photography · Storytelling · Ideas · Exploring new possibilities
-
-<p align="center">
-  <b>EXPLORE</b> interests &nbsp; → &nbsp;
-  <b>CREATE</b> experiences &nbsp; → &nbsp;
-  <b>BUILD</b> ideas
-</p>
-
----
-
-<h2 align="left">02 / PROJECTS 🚀</h2>
-
-A few things I've been bringing to life.
-
-### 💸 Spendly
-Personal finance and expense tracking application.
-
-- Transaction management and analytics
-- Budget management and savings goals
-- Recurring transactions and financial insights
-
-**Tech:** Python · Django · JavaScript · SQLite
-
-[VIEW PROJECT →](YOUR_SPENDLY_REPOSITORY_URL)
-
-### 🖥️ CampusOffline
-A project exploring practical campus-related solutions.
-
-[VIEW PROJECT →](YOUR_PROJECT_REPOSITORY_URL)
-
-### ✨ More experiments coming soon...
-
----
-
-<h2 align="left">03 / STACK & TOOLS 🧩</h2>
-
-Things I use, learn and experiment with.
-
-**LANGUAGES**
-
-<p>
-  <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-</p>
-
-**WEB DEVELOPMENT**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
-</p>
-
-**DATA & ANALYTICS**
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
-</p>
-
-**TOOLS & CREATIVE**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img src="https://img.shields.io/badge/Design-FF69B4?style=for-the-badge&logo=figma&logoColor=white">
-</p>
-
----
-
-<h2 align="left">04 / THE MAKING LOG 📈</h2>
-
-*Every commit is a little step forward.*
+**✦ INTO:** Technology · Design · Photography · Storytelling · Ideas · Exploring new possibilities
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/BD91E8/Alice-Ag" width="100%" alt="Alice's GitHub contribution graph">
-  
-  <br>
-  <i>Still learning. Still building. Still figuring things out.</i>
+  **EXPLORE** interests &nbsp; → &nbsp; **CREATE** experiences &nbsp; → &nbsp; **BUILD** ideas
 </div>
 
----
+<br>
 
-<h2 align="left">05 / FIND ME AROUND 💌</h2>
+<img src="assets/labels/02-projects.svg" width="100%" alt="02 / Projects" />
 
-I'm always happy to connect, exchange ideas and explore interesting things together!
+*A few things I've been bringing to life.*
 
-<p align="center">
-  <a href="https://github.com/Alice-Ag">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
+### 💸 Spendly
+**Personal finance and expense-tracking application**
+
+A Django-based application designed to make everyday money management easier to understand and manage.
+
+- Transaction management with search, filters, sorting and pagination
+- Budgets, recurring transactions and savings goals
+- Dashboard insights, spending trends and financial summaries
+- Responsive fintech-inspired interface
+
+[Explore my GitHub repositories](https://github.com/Alice-Ag?tab=repositories) · [Connect with me on LinkedIn](https://www.linkedin.com/in/alice-agarwal/)
+
+<br>
+
+<img src="assets/labels/03-stack.svg" width="100%" alt="03 / Stack" />
+
+*Tools I use, concepts I'm exploring, and things I'm learning by building.*
+
+**LANGUAGES**  
+![C++](https://img.shields.io/badge/C%2B%2B-24203B?style=for-the-badge&logo=c%2B%2B&logoColor=9EDCFF) ![Python](https://img.shields.io/badge/Python-24203B?style=for-the-badge&logo=python&logoColor=FFE08A) ![JavaScript](https://img.shields.io/badge/JavaScript-24203B?style=for-the-badge&logo=javascript&logoColor=FFE08A) ![HTML5](https://img.shields.io/badge/HTML5-24203B?style=for-the-badge&logo=html5&logoColor=FF9B78) ![CSS3](https://img.shields.io/badge/CSS3-24203B?style=for-the-badge&logo=css3&logoColor=8CCBFF)
+
+**WEB / DEVELOPMENT**  
+![Django](https://img.shields.io/badge/Django-24203B?style=for-the-badge&logo=django&logoColor=9DE5B2) ![SQLite](https://img.shields.io/badge/SQLite-24203B?style=for-the-badge&logo=sqlite&logoColor=9EDCFF) ![Git](https://img.shields.io/badge/Git-24203B?style=for-the-badge&logo=git&logoColor=FF9B78) ![GitHub](https://img.shields.io/badge/GitHub-24203B?style=for-the-badge&logo=github&logoColor=FFFFFF)
+
+**DATA / COMPUTER VISION**  
+![NumPy](https://img.shields.io/badge/NumPy-24203B?style=for-the-badge&logo=numpy&logoColor=9EDCFF) ![Pandas](https://img.shields.io/badge/Pandas-24203B?style=for-the-badge&logo=pandas&logoColor=C6A8FF) ![Matplotlib](https://img.shields.io/badge/Matplotlib-24203B?style=for-the-badge&logo=plotly&logoColor=FFE08A) ![OpenCV](https://img.shields.io/badge/OpenCV-24203B?style=for-the-badge&logo=opencv&logoColor=FF9B78)
+
+**EVERYDAY TOOLS**  
+![VS Code](https://img.shields.io/badge/VS_Code-24203B?style=for-the-badge&logo=visualstudiocode&logoColor=8CCBFF) ![Jupyter](https://img.shields.io/badge/Jupyter-24203B?style=for-the-badge&logo=jupyter&logoColor=FFB36C)
+
+<br>
+
+<img src="assets/labels/04-making-log.svg" width="100%" alt="04 / The Making Log" />
+
+*Little steps, experiments, debugging sessions and ideas turning into something real.*
 
 <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alice-Ag&bg_color=17152b&color=f4c7e8&line=ffb36c&point=6be0d2&area=true&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY" width="100%" alt="GitHub contribution activity graph" />
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=Alice-Ag&show_icons=true&hide_border=true&bg_color=17152b&title_color=f4c7e8&text_color=e9e2f4&icon_color=ffb36c" height="150" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alice-Ag&layout=compact&hide_border=true&bg_color=17152b&title_color=f4c7e8&text_color=e9e2f4" height="150" alt="Most used languages" />
+</div>
 
-### STILL EXPLORING. STILL CREATING. STILL IN PROGRESS. ♡
+<br>
 
+<img src="assets/labels/05-contact.svg" width="100%" alt="05 / Find me around" />
+
+<div align="center">
+  Always happy to connect, exchange ideas and explore interesting things together.
+  <br><br>
+  [![GitHub](https://img.shields.io/badge/GITHUB-26183F?style=for-the-badge&logo=github&logoColor=F8C9E8)](https://github.com/Alice-Ag)
+  &nbsp;
+  [![LinkedIn](https://img.shields.io/badge/LINKEDIN-26183F?style=for-the-badge&logo=linkedin&logoColor=8CCBFF)](https://www.linkedin.com/in/alice-agarwal/)
+  <br><br>
+  **STILL EXPLORING. STILL CREATING. STILL IN PROGRESS. ✦**
 </div>
